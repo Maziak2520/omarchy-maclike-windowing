@@ -1,0 +1,10 @@
+{
+  "schemaVersion": 1,
+  "id": "maziak.maclike-windowing",
+  "name": "Mac-like Windowing",
+  "version": "1.0.0",
+  "author": "maziak",
+  "description": "Window overview, reversed workspace swipes, natural scrolling, and windows that follow you across workspaces",
+  "kinds": ["overlay", "service"],
+  "entryPoints": { "overlay": "Overview.qml", "service": "Service.qml" }
+}
